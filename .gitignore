@@ -1,0 +1,10 @@
+.venv/
+.ruff_cache/
+__pycache__/
+build/
+dist/
+*.egg-info/
+*.json
+*.jsonl
+*.html
+!src/rag_span_lab/sample/*.jsonl

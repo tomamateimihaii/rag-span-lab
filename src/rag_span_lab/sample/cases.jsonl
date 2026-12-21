@@ -1,0 +1,7 @@
+{"id":"weekend","query":"weekend pass included ride minutes","evidence":[{"source":"passes.md","quote":"It includes the first thirty minutes of each ride."}]}
+{"id":"green-light","query":"return complete light green receipt","evidence":[{"source":"rides.md","quote":"the light turns green and the app shows a receipt."}]}
+{"id":"no-docks","query":"full station dock Extra time free minutes","evidence":[{"source":"rides.md","quote":"This adds fifteen free minutes to reach a nearby station."}]}
+{"id":"lost-card","query":"freeze lost card unlock replacement","evidence":[{"source":"account.md","quote":"Select Cards and freeze the lost card before ordering a replacement."}]}
+{"id":"dispute","query":"disputed charge support request","evidence":[{"source":"account.md","quote":"include the bike number and the receipt in the support request."}]}
+{"id":"family-receipt","query":"family bikes separate receipt export Download PDF","evidence":[{"source":"passes.md","quote":"The app creates a separate receipt for each bike."},{"source":"account.md","quote":"open the ride and select Download PDF."}]}
+{"id":"reserve","query":"reservation timer bike released minutes","evidence":[{"source":"rides.md","quote":"After five minutes the bike is released automatically."}]}

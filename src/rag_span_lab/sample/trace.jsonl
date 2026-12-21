@@ -1,0 +1,7 @@
+{"id":"weekend","chunks":[{"source":"passes.md","start":0,"end":30}]}
+{"id":"green-light","chunks":[{"source":"rides.md","quote":"the light turns green and the app"},{"source":"rides.md","quote":"the app shows a receipt."}]}
+{"id":"no-docks","chunks":[{"source":"rides.md","start":0,"end":35},{"source":"rides.md","start":54,"end":85}]}
+{"id":"lost-card","chunks":[{"source":"account.md","start":29,"end":41},{"source":"passes.md","start":0,"end":11},{"source":"rides.md","start":10,"end":20},{"source":"account.md","start":4,"end":24}]}
+{"id":"dispute","chunks":[{"source":"passes.md","start":44,"end":69}]}
+{"id":"family-receipt","chunks":[{"source":"passes.md","quote":"The app creates a separate receipt for each bike."},{"source":"account.md","quote":"open the ride and select Download PDF."}]}
+{"id":"reserve","chunks":[{"source":"rides.md","quote":"The reservation timer starts when the rider taps Hold."},{"source":"rides.md","quote":"After five minutes the bike is released automatically."}]}

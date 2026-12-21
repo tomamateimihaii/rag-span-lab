@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-span-lab"
+version = "0.1.0"
+description = "Diagnose missing evidence in retrieval pipelines by replaying ranked chunks under a word budget"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/tomamateimihaii/rag-span-lab"
+
+[project.scripts]
+rag-span-lab = "rag_span_lab.cli:main"
+
+[tool.setuptools.package-data]
+rag_span_lab = ["sample/*.jsonl", "sample/docs/*.md"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]
